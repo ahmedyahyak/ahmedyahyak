@@ -14,6 +14,12 @@ Omani founder and author. I founded **TSB Labs**, an Omani AI studio that builds
 
 I am also a cofounder of AI Founder Hub, a learning community for people building AI businesses, and of Devmate Solutions, an AI and software agency.
 
+## How it is built
+
+TypeScript, Postgres and Supabase, Next.js, Expo and React Native, and Claude for the agents. Built for Arabic and English, right to left included, and for phones, tablets and laptops.
+
+Product and client code stays in private repositories. To see the work, visit the live sites above or [book a call](https://cal.com/ahmedyahyak/tsb-discovery).
+
 ## How I work
 
 - Write down the work before buying a tool. If it cannot be described in plain sentences, that is the first job.
