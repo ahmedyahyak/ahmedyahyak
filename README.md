@@ -1,14 +1,14 @@
 # Ahmed Yahya Al Kindi
 
-Omani founder and author. I founded **TSB Labs**, an Omani AI studio that builds AI systems for businesses and makes its own products under the Madar name: **Madar OS**, an AI operating system for owner run businesses, **Madar POS** and the **Madar Personal Assistant**. I wrote **The System Builder**, a book on replacing motivation with structure. I design the system first, then build it.
+Omani founder and author. I founded **TSB Labs**, a global technology studio of GCC origin that builds AI systems for businesses and makes its own products under the Madar name: **Madar OS**, an AI operating system for owner run businesses, **Madar POS** and the **Madar Personal Assistant**. I wrote **The System Builder**, a book on replacing motivation with structure. I design the system first, then build it.
 
 ## What I build
 
 | | |
 |---|---|
-| **TSB Labs** | An Omani AI studio: platforms, apps and AI systems for businesses. [tsblabshq.com](https://www.tsblabshq.com) |
+| **TSB Labs** | A global technology studio of GCC origin: platforms, apps and AI systems for businesses. [tsblabshq.com](https://www.tsblabshq.com) |
 | **Madar OS** | An AI operating system for owner run businesses. Anything it cannot undo, such as sending money or deleting a record, waits for the owner's yes. [madar-os.com](https://madar-os.com) |
-| **Madar POS** | A cashier and stock system, sector by sector, that keeps selling when the internet drops. Live for grocery shops and supermarkets, in preview for laundries, with more trades coming. [madar-os.com/pos](https://madar-os.com/pos) |
+| **Madar POS** | A cashier and stock system, sector by sector, that keeps selling when the internet drops. Live for grocery shops, supermarkets and laundries, with more trades coming. [madar-os.com/pos](https://madar-os.com/pos) |
 | **Madar Personal Assistant** | An AI assistant built around one person's day and goals, in Arabic and English: routines, trackers, coaching and finished documents. [madar-os.com/assistant](https://madar-os.com/assistant) |
 | **The System Builder** | My book on discipline, structure and strategic thinking. [Amazon](https://www.amazon.com/author/ahmedyahyak) |
 
